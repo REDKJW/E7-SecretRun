@@ -1,0 +1,10 @@
+/build/
+/WORK_RECORDS.md
+*.log
+*.bgra
+*.ini
+*.pdb
+*.previous
+*.exe
+*.zip
+/.vs/
